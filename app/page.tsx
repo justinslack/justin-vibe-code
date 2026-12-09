@@ -81,14 +81,14 @@ export default function Home() {
     <main className="mx-auto w-full max-w-7xl flex-1 px-6 py-14 sm:px-8 lg:px-10 lg:py-20">
       <header className="mb-10 max-w-2xl sm:mb-12">
         <p className="mb-3 text-sm font-semibold tracking-wide text-primary">
-          THE TOOLKIT
+          VIBE CODE TOOLKIT
         </p>
         <h1 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-          A good place to start.
+          Build better interfaces, one detail at a time.
         </h1>
         <p className="mt-3 text-base leading-7 text-muted-foreground">
-          Everything you need to shape thoughtful, consistent interfaces—from
-          the first building block to the final detail.
+          Explore practical components, patterns, and guidance to turn your
+          ideas into polished, accessible experiences.
         </p>
       </header>
 
